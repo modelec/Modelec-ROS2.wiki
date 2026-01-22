@@ -4,8 +4,8 @@ Modelec is a team of student who are competiting in [Coupe de France de Robotiqu
 Modelec interfaces contain all the msg / srv type definition
 
 ### Msg
-| Name 	| Description  	| Field   	| Usage |
-|---	|-------	|-------	| ----  |
-| `Action/Array/ActionRelayStateArray.msg`  	|   		|               |       |
+| Name 	| Description  	| Field   	| Topic | Usage |
+|---	|-------	|-------	| ----  | ---	|
+| `Action/ActionAscPos.msg`  	| Control the position of the Elevator | `int32 pos` `float64 value` `bool success` | `/` |  |
 |   	|   		|               |       |
 |   	|   		|               |       |
