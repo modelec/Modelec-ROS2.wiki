@@ -6,6 +6,6 @@ Modelec interfaces contain all the msg / srv type definition
 ### Msg
 | Name 	| Description  	| Field   	| Topic | Usage |
 |---	|-------	|-------	| ----  | ---	|
-| `Action/ActionAscPos.msg`  	| Control the position of the Elevator | `int32 pos` `float64 value` `bool success` | `/` |  |
+| `Action/ActionAscPos.msg`  	| Control the position of the Elevator | `int32 pos`<br>`float64 value`<br>`bool success` | `/` |  |
 |   	|   		|               |       |
 |   	|   		|               |       |
